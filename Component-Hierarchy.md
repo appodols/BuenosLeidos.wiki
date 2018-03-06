@@ -1,11 +1,10 @@
 
 *  Home page
-   * Nav Bar--containing, Home, MyBooks, Browse, Community, and search, additional icons for features are in top ri* ght
-Main window
-Contains two main categories of features
-a) newsfeed representing what my friends have been reading
-b) various features incentivizing user to read such as links to other books, challenges, recommendations, blogs etc.
-
+   * Nav Bar
+   * Main Window
+      * Left sub-window: current books that user is reading
+      * Right sub-window: recommended books
+  
 
 
 Bookshelf

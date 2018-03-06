@@ -1,5 +1,6 @@
 
 *  Home page
+   * 
 Nav Bar--containing, Home, MyBooks, Browse, Community, and search, additional icons for features are in top ri* ght
 Main window
 Contains two main categories of features

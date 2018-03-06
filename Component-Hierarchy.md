@@ -4,7 +4,20 @@
    * Main Window
       * Left sub-window: current books that user is reading
       * Right sub-window: recommended books
-  
+
+
+* Nav Bar
+   * Essential Elements (left)
+       * Books
+       * Browse
+       * Community
+   * Non-essential Elements (right)
+
+
+ * Bookshelf
+    * Nav bar
+
+
 
 
 Bookshelf

@@ -3,6 +3,7 @@ Users:
 2. Password-digest, string, not null
 3. Username: string, not null
 4. Session-token: string, not null
+5. E-mail, string
 
 Books:
 1. ID, integer, primary key

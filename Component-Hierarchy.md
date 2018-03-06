@@ -13,29 +13,15 @@
        * Community
    * Non-essential Elements (right)
 
-
  * Bookshelf
     * Nav bar
-
-
-
-
-Bookshelf
-Composed of nav bar, and main page
-Nav bar contains all core elements
-Main page can further be broke into:
-component with links and functionality to content related to bookshelf
-The bookshelf itself, which is essentially a datatable containing useful attributes
-
-
-
-Book
-Again, top part of page is composed with Goodreads nav bar  
-Then, there are 3 components.  Seems like they may be organized in importance from left to right.
-Left
-Box dedicated to containing the title of the book, the image, whether or not the user is currently reading, and a rating
-Middle
-‘Endless scroll’ style content containing a) a box containing information relevant to the book.  This seems to be organized from most important in the top to less relevant in the bottom.
-Right
-Less important info about the book, ie, the genre can be classified into, an about the author section, etc.
-
+    * Main page
+        * Left: Links to user's bookshelves
+        * Center: Book Shelf (data-table with pertinent elements)
+  
+* Book
+    * Nav bar 
+    * Left: box containing image of book, 'read-status,' and a reading
+    * Center: box containing title, author, summary
+    * Right: Links to other recommended books
+    * Bottom: reviews
